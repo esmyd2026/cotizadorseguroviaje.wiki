@@ -368,7 +368,7 @@ El listado principal presenta:
 - **Fecha de creación.**
 
 Los registros pueden encontrarse principalmente en los estados **Cotizado** o **Contratado**.
-<img width="1135" height="904" alt="image" src="https://github.com/user-attachments/assets/4baf6192-4df8-4156-9e00-57e097a5c9bb" />
+<img width="1323" height="910" alt="image" src="https://github.com/user-attachments/assets/10b2f418-770c-4d97-bcb9-3d171cda2004" />
 
 ---
 
@@ -417,7 +417,8 @@ Cuando existe una contratación se presenta:
 
 Cuando corresponde, también se muestra la información relacionada con la cuenta creada para que el asegurado pueda acceder posteriormente al sistema.
 
-<img width="1920" height="1411" alt="PANEL_ADMIN_DETALLE_COTIZACION" src="https://github.com/user-attachments/assets/36decb11-4239-4b00-be3e-cfdc25cdad4d" />
+ 
+<img width="1218" height="916" alt="image" src="https://github.com/user-attachments/assets/0fb198b4-c210-4a8e-abfa-990e26779039" />
 
 
 # Resumen del flujo
