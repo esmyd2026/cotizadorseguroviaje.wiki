@@ -45,8 +45,7 @@ La información de los países es obtenida a través del **backend de Laravel**,
 
 La región asociada a cada destino será utilizada posteriormente para determinar el **recargo correspondiente en la cotización**.
 
-<img width="1366" height="814" alt="cotizadorParametrosViaje002" src="https://github.com/user-attachments/assets/8201cde9-4040-457e-a3b2-05415284a146" />
-
+<img width="1024" height="679" alt="image" src="https://github.com/user-attachments/assets/73b207c3-21ba-4ca5-be56-7c1f8622c13a" />
 ---
 
 ## 3. Fechas del viaje
