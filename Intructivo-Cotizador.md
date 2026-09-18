@@ -71,8 +71,7 @@ Una vez seleccionadas las fechas, se muestra inmediatamente la duración calcula
 El cálculo definitivo de los días utilizados para establecer el precio es realizado por el **backend**.
 
 
-<img width="1366" height="812" alt="cotizadorParametrosViaje1" src="https://github.com/user-attachments/assets/54d42a9f-8d87-4980-a324-b363f2d7946a" />
-
+<img width="1021" height="679" alt="image" src="https://github.com/user-attachments/assets/a9b7db77-b47e-41d7-b026-b64d63ff1ed2" />
 ---
 
 # Datos del viajero
