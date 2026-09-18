@@ -23,7 +23,7 @@ Esta selección permite adaptar dinámicamente los siguientes pasos de la cotiza
 
 En esta primera etapa todavía no se solicitan datos personales, manteniendo el inicio del proceso **rápido y sencillo**.
 
-<img width="1366" height="812" alt="cotizadorParametrosViaje001" src="https://github.com/user-attachments/assets/389ac732-588a-4328-846c-2fd5c1de0d71" />
+<img width="1347" height="765" alt="image" src="https://github.com/user-attachments/assets/41300ba9-d19e-4a83-a5cd-e3a075580c6d" />
 
 
 ---
