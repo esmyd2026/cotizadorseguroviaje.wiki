@@ -330,7 +330,7 @@ Para acceder, el usuario autorizado debe proporcionar:
 
 El acceso administrativo permite mantener separadas las operaciones internas de gestión del proceso utilizado por los clientes para realizar sus cotizaciones.
 
-<img width="1366" height="599" alt="login" src="https://github.com/user-attachments/assets/e1922f1e-8e49-42ff-9136-4be2da21b183" />
+<img width="1174" height="890" alt="image" src="https://github.com/user-attachments/assets/919a81ee-0288-4e04-9081-8673c5d7ce1e" />
 
 ---
 
@@ -368,8 +368,7 @@ El listado principal presenta:
 - **Fecha de creación.**
 
 Los registros pueden encontrarse principalmente en los estados **Cotizado** o **Contratado**.
-
-<img width="1920" height="1411" alt="ADMIN_LISTADO_COTIZACION" src="https://github.com/user-attachments/assets/fde35db5-4360-426f-a383-b7912aab14d5" />
+<img width="1135" height="904" alt="image" src="https://github.com/user-attachments/assets/4baf6192-4df8-4156-9e00-57e097a5c9bb" />
 
 ---
 
