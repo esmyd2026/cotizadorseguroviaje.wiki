@@ -23,7 +23,7 @@ Esta selección permite adaptar dinámicamente los siguientes pasos de la cotiza
 
 En esta primera etapa todavía no se solicitan datos personales, manteniendo el inicio del proceso **rápido y sencillo**.
 
-<img width="1347" height="765" alt="image" src="https://github.com/user-attachments/assets/41300ba9-d19e-4a83-a5cd-e3a075580c6d" />
+<img width="1536" height="1024" alt="principal" src="https://github.com/user-attachments/assets/cb1700b8-9849-4033-98c0-56559950f08d" />
 
 
 ---
