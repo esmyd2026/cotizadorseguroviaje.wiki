@@ -95,8 +95,7 @@ En esta pantalla se recopila la información necesaria para identificar al asegu
 En la parte superior se mantiene visible un resumen del viaje seleccionado anteriormente, permitiendo al usuario conservar el contexto y editarlo si fue
 ra necesario.
 
-<img width="1366" height="1209" alt="quienviaja" src="https://github.com/user-attachments/assets/fdbac163-7748-4d8d-b837-6a1d0aa7cbb1" />
-
+<img width="1022" height="680" alt="image" src="https://github.com/user-attachments/assets/a73631e9-925e-4462-a431-a8b912ce5f44" />
 ---
 
 ## 5. Validaciones de información
